@@ -14,12 +14,12 @@ Bots:
 After all this I happened across a musing someone had on the internet about using a neural network to predict stock price movements. Why not? I've come this far so I might as well try something new. So I started reading about neural networks and trading. 
 
 Reading:
-  http://www.comp.nus.edu.sg/~tancl/publications/j1999-2000/Neuro-Yao.pdf
-  https://arxiv.org/ftp/cond-mat/papers/0304/0304469.pdf
+  http://www.comp.nus.edu.sg/~tancl/publications/j1999-2000/Neuro-Yao.pdf;
+  https://arxiv.org/ftp/cond-mat/papers/0304/0304469.pdf;
   reddit: /r/algotrading
 
 Python libraries:
-  pybrain
+  pybrain;
   neurolab
 
 And that where we are now. I'm trying to decide which inputs will work best, and what the criteria for success is. Do we want to just know if the price will go up or down? do we want to predict how big the delta will be? I dunno man. Even if this doesn't interest you at all hopefully it made you not bored for at least a couple minutes :)
