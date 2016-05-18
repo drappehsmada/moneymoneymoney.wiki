@@ -5,11 +5,11 @@ The more interesting thing is that the poloniex exchange has an api so you can r
 So I started reading about technical indicators on stocks and how to calculate them and which ones work best and how I can make day trading crypto currency profitable. I'll put up all the bots I built so you can look at them. Nothing really worked really well. like 50%. The best one was probably the Stochastic Oscillator with a period of 5 minutes. 
 
 Bots:
--ConvergingAveragesBot_v1 --> http://www.investopedia.com/terms/m/movingaverage.asp
--MACDbot_v0_1 --> http://www.investopedia.com/terms/m/macd.asp ** I think there might actually be a bug in this that I only discovered whil working on the neural network
--StochasticOscillatorBot_v0_1 --> http://www.investopedia.com/terms/s/stochasticoscillator.asp
--ThreadedStochOscBot_v0_1 --> Same as above only with threading! allows for user input to buy or sell
--TestUi_v_2 --> this is an experiment with the StochOsc bot in GUI form. Has a dependency on pyQt which you should download because it's aweosme
++ ConvergingAveragesBot_v1 --> http://www.investopedia.com/terms/m/movingaverage.asp
++ MACDbot_v0_1 --> http://www.investopedia.com/terms/m/macd.asp ** I think there might actually be a bug in this that I only discovered whil working on the neural network
++ StochasticOscillatorBot_v0_1 --> http://www.investopedia.com/terms/s/stochasticoscillator.asp
++ ThreadedStochOscBot_v0_1 --> Same as above only with threading! allows for user input to buy or sell
++ TestUi_v_2 --> this is an experiment with the StochOsc bot in GUI form. Has a dependency on pyQt which you should download because it's aweosme
 
 After all this I happened across a musing someone had on the internet about using a neural network to predict stock price movements. Why not? I've come this far so I might as well try something new. So I started reading about neural networks and trading. 
 
