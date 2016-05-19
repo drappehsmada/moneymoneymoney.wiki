@@ -1,1 +1,1 @@
-Welcome to the moneymoneymoney wiki!
+Look at the other pages
