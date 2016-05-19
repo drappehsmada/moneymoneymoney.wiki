@@ -1,4 +1,4 @@
-#Where to get stuff# 
+#Where to get stuf 
 
 + http://www.lfd.uci.edu/~gohlke/pythonlibs/ <-get numpy and scipy here. pick the whl for your python install and use pip to install (ie in cmd: pip install file.whl
 + pip install https://github.com/pybrain/pybrain/archive/0.3.3.zip <-- to install pybrain - do to the install location and run the test script to make sure it worked! it has dependancies on numpy and scipy so install those first
